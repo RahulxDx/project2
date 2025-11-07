@@ -1,0 +1,113 @@
+{
+  "research_notes": [
+    {
+      "id": "RN001",
+      "title": "Remdesivir Market Analysis",
+      "content": "Remdesivir shows strong potential in the antiviral market with increasing demand post-COVID-19. Patent protection until 2035 provides significant competitive advantage.",
+      "author": "Dr. Sarah Johnson",
+      "date": "2024-01-15",
+      "tags": ["market analysis", "antiviral", "patent"],
+      "molecules": ["Remdesivir"]
+    },
+    {
+      "id": "RN002", 
+      "title": "Oncology Immunotherapy Trends",
+      "content": "PD-1 inhibitors like Pembrolizumab and Nivolumab are driving growth in oncology market. Combination therapies showing promising results in clinical trials.",
+      "author": "Dr. Michael Chen",
+      "date": "2024-01-20",
+      "tags": ["oncology", "immunotherapy", "clinical trials"],
+      "molecules": ["Pembrolizumab", "Nivolumab"]
+    },
+    {
+      "id": "RN003",
+      "title": "Generic Drug Market Opportunities",
+      "content": "Several high-value drugs going off-patent in next 5 years. Atorvastatin and Lisinopril generics showing strong market penetration.",
+      "author": "Dr. Emily Rodriguez",
+      "date": "2024-01-25",
+      "tags": ["generic drugs", "patent expiry", "market opportunity"],
+      "molecules": ["Atorvastatin", "Lisinopril"]
+    },
+    {
+      "id": "RN004",
+      "title": "Alzheimer's Disease Research Update",
+      "content": "Donepezil remains standard of care despite new treatments. Market shows steady growth with aging population demographics.",
+      "author": "Dr. James Wilson",
+      "date": "2024-02-01",
+      "tags": ["neurology", "alzheimer's", "market trends"],
+      "molecules": ["Donepezil"]
+    },
+    {
+      "id": "RN005",
+      "title": "Biologic Manufacturing Challenges",
+      "content": "Monoclonal antibodies like Adalimumab and Trastuzumab face manufacturing complexity and regulatory challenges. Biosimilar competition increasing.",
+      "author": "Dr. Lisa Thompson",
+      "date": "2024-02-05",
+      "tags": ["biologics", "manufacturing", "biosimilars"],
+      "molecules": ["Adalimumab", "Trastuzumab"]
+    }
+  ],
+  "competitive_intelligence": [
+    {
+      "id": "CI001",
+      "title": "Gilead Sciences Pipeline Analysis",
+      "content": "Gilead focusing on antiviral and oncology segments. Strong patent portfolio in Remdesivir family compounds.",
+      "company": "Gilead Sciences",
+      "date": "2024-01-18",
+      "molecules": ["Remdesivir"]
+    },
+    {
+      "id": "CI002",
+      "title": "Merck & Co Market Strategy",
+      "content": "Merck leading in immuno-oncology with Pembrolizumab. Expanding indications and combination therapies.",
+      "company": "Merck & Co",
+      "date": "2024-01-22",
+      "molecules": ["Pembrolizumab"]
+    },
+    {
+      "id": "CI003",
+      "title": "Bristol-Myers Squibb Portfolio Review",
+      "content": "BMS strong in oncology with Nivolumab. Focus on combination therapies and new indications.",
+      "company": "Bristol-Myers Squibb",
+      "date": "2024-01-28",
+      "molecules": ["Nivolumab"]
+    }
+  ],
+  "regulatory_updates": [
+    {
+      "id": "RU001",
+      "title": "FDA Guidance on Antiviral Development",
+      "content": "New FDA guidance emphasizes need for robust clinical endpoints in antiviral drug development.",
+      "agency": "FDA",
+      "date": "2024-01-12",
+      "molecules": ["Remdesivir"]
+    },
+    {
+      "id": "RU002",
+      "title": "EMA Oncology Drug Approval Process",
+      "content": "EMA streamlining approval process for oncology drugs with breakthrough designation.",
+      "agency": "EMA",
+      "date": "2024-01-16",
+      "molecules": ["Pembrolizumab", "Nivolumab"]
+    }
+  ],
+  "market_forecasts": [
+    {
+      "id": "MF001",
+      "title": "Oncology Market Growth Projection",
+      "content": "Oncology market expected to grow 12% CAGR through 2030, driven by immunotherapy and targeted therapies.",
+      "therapy_area": "Oncology",
+      "forecast_period": "2024-2030",
+      "cagr": 12.0,
+      "molecules": ["Pembrolizumab", "Nivolumab", "Trastuzumab"]
+    },
+    {
+      "id": "MF002",
+      "title": "Antiviral Market Trends",
+      "content": "Antiviral market showing 8% growth with focus on broad-spectrum antivirals and pandemic preparedness.",
+      "therapy_area": "Infectious Disease",
+      "forecast_period": "2024-2030",
+      "cagr": 8.0,
+      "molecules": ["Remdesivir"]
+    }
+  ]
+}

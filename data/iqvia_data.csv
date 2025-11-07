@@ -1,0 +1,16 @@
+therapy_area,molecule_name,market_size_billion,growth_rate_percent,competitor_count,launch_year,patent_expiry,market_share_percent
+Oncology,Remdesivir,15.2,8.5,12,2020,2035,12.3
+Oncology,Pembrolizumab,28.7,15.2,8,2014,2028,18.9
+Cardiology,Atorvastatin,12.4,3.2,25,1996,2011,8.7
+Neurology,Donepezil,4.8,2.1,15,1996,2012,22.1
+Infectious Disease,Remdesivir,8.9,45.6,6,2020,2035,35.2
+Oncology,Nivolumab,22.1,12.8,10,2014,2028,14.6
+Diabetes,Metformin,6.7,1.8,30,1995,2012,15.4
+Respiratory,Albuterol,3.2,4.2,20,1981,2000,18.9
+Immunology,Adalimumab,19.8,7.3,5,2002,2016,25.3
+Oncology,Trastuzumab,16.5,9.1,7,1998,2019,11.8
+Cardiology,Lisinopril,5.9,2.5,18,1987,2002,13.2
+Neurology,Memantine,2.1,1.9,12,2003,2018,19.7
+Infectious Disease,Vancomycin,1.8,3.4,8,1958,1978,28.4
+Oncology,Bevacizumab,14.3,6.7,9,2004,2019,9.2
+Diabetes,Insulin Glargine,8.2,4.1,12,2000,2015,16.8

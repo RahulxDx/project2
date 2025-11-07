@@ -1,0 +1,21 @@
+molecule_name,patent_number,filing_date,expiry_date,status,assignee,patent_type,claims_count,priority_country
+Remdesivir,US10703789B2,2016-05-15,2036-05-15,Active,Gilead Sciences,Composition of Matter,45,USA
+Remdesivir,EP3241800B1,2016-05-15,2036-05-15,Active,Gilead Sciences,Composition of Matter,38,USA
+Pembrolizumab,US8354509B2,2008-09-04,2028-09-04,Active,Merck & Co,Monoclonal Antibody,52,USA
+Pembrolizumab,EP2321316B1,2008-09-04,2028-09-04,Active,Merck & Co,Monoclonal Antibody,41,USA
+Atorvastatin,US4681893A,1986-01-31,2006-01-31,Expired,Warner-Lambert,Composition of Matter,28,USA
+Atorvastatin,EP0247633B1,1986-01-31,2006-01-31,Expired,Warner-Lambert,Composition of Matter,22,USA
+Donepezil,US4814470A,1987-03-25,2007-03-25,Expired,Eisai Co,Composition of Matter,31,Japan
+Donepezil,EP0247633B1,1987-03-25,2007-03-25,Expired,Eisai Co,Composition of Matter,25,Japan
+Nivolumab,US8354509B2,2008-09-04,2028-09-04,Active,Bristol-Myers Squibb,Monoclonal Antibody,48,USA
+Nivolumab,EP2321316B1,2008-09-04,2028-09-04,Active,Bristol-Myers Squibb,Monoclonal Antibody,39,USA
+Metformin,US3174900A,1962-01-15,1982-01-15,Expired,Merck & Co,Composition of Matter,15,USA
+Metformin,GB1025118A,1962-01-15,1982-01-15,Expired,Merck & Co,Composition of Matter,12,UK
+Albuterol,US3484460A,1967-08-15,1987-08-15,Expired,Allen & Hanburys,Composition of Matter,18,UK
+Albuterol,GB1155118A,1967-08-15,1987-08-15,Expired,Allen & Hanburys,Composition of Matter,14,UK
+Adalimumab,US6090382A,1996-02-09,2016-02-09,Expired,Abbott Laboratories,Monoclonal Antibody,35,USA
+Adalimumab,EP0590058B1,1996-02-09,2016-02-09,Expired,Abbott Laboratories,Monoclonal Antibody,28,USA
+Trastuzumab,US5859205A,1995-12-22,2015-12-22,Expired,Genentech,Monoclonal Antibody,42,USA
+Trastuzumab,EP0590058B1,1995-12-22,2015-12-22,Expired,Genentech,Monoclonal Antibody,33,USA
+Lisinopril,US4522816A,1983-07-08,2003-07-08,Expired,Merck & Co,Composition of Matter,26,USA
+Lisinopril,EP0128745B1,1983-07-08,2003-07-08,Expired,Merck & Co,Composition of Matter,21,USA

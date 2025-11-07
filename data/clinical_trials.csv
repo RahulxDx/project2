@@ -1,0 +1,21 @@
+molecule_name,trial_id,phase,status,start_date,end_date,indication,sponsor,participants,primary_endpoint,results
+Remdesivir,NCT04257656,Phase 3,Completed,2020-02-06,2020-04-19,COVID-19,Gilead Sciences,1063,Time to Recovery,Positive
+Remdesivir,NCT04280705,Phase 3,Completed,2020-02-21,2020-05-01,COVID-19,Gilead Sciences,1059,Mortality Rate,Positive
+Pembrolizumab,NCT03142334,Phase 3,Active,2017-05-01,2024-12-31,Non-small Cell Lung Cancer,Merck & Co,1274,Overall Survival,Interim Positive
+Pembrolizumab,NCT02576431,Phase 3,Completed,2015-10-01,2020-06-30,Melanoma,Merck & Co,834,Progression-Free Survival,Positive
+Atorvastatin,NCT00327652,Phase 4,Completed,2006-01-01,2008-12-31,Cardiovascular Disease,Pfizer,10047,Cardiovascular Events,Positive
+Atorvastatin,NCT00147602,Phase 3,Completed,2005-01-01,2007-12-31,Hypercholesterolemia,Pfizer,18565,LDL Cholesterol Reduction,Positive
+Donepezil,NCT00000171,Phase 3,Completed,1999-01-01,2001-12-31,Alzheimer's Disease,Eisai Co,473,Cognitive Function,Positive
+Donepezil,NCT00000172,Phase 4,Completed,2002-01-01,2004-12-31,Alzheimer's Disease,Eisai Co,821,Quality of Life,Positive
+Nivolumab,NCT01673867,Phase 3,Completed,2012-09-01,2015-12-31,Melanoma,Bristol-Myers Squibb,418,Overall Survival,Positive
+Nivolumab,NCT01642004,Phase 3,Active,2012-08-01,2024-06-30,Non-small Cell Lung Cancer,Bristol-Myers Squibb,582,Progression-Free Survival,Interim Positive
+Metformin,NCT00210937,Phase 3,Completed,2005-01-01,2007-12-31,Type 2 Diabetes,Merck & Co,2151,HbA1c Reduction,Positive
+Metformin,NCT00000620,Phase 4,Completed,1999-01-01,2001-12-31,Type 2 Diabetes,Merck & Co,1704,Cardiovascular Outcomes,Positive
+Albuterol,NCT00000621,Phase 3,Completed,1999-01-01,2001-12-31,Asthma,GlaxoSmithKline,1205,FEV1 Improvement,Positive
+Albuterol,NCT00000622,Phase 4,Completed,2002-01-01,2004-12-31,COPD,GlaxoSmithKline,892,Symptom Control,Positive
+Adalimumab,NCT00048581,Phase 3,Completed,2002-01-01,2004-12-31,Rheumatoid Arthritis,Abbott Laboratories,619,ACR20 Response,Positive
+Adalimumab,NCT00048582,Phase 3,Completed,2002-01-01,2004-12-31,Psoriatic Arthritis,Abbott Laboratories,313,ACR20 Response,Positive
+Trastuzumab,NCT00045032,Phase 3,Completed,2001-01-01,2003-12-31,Breast Cancer,Genentech,4691,Disease-Free Survival,Positive
+Trastuzumab,NCT00045033,Phase 3,Completed,2001-01-01,2003-12-31,Metastatic Breast Cancer,Genentech,235,Overall Survival,Positive
+Lisinopril,NCT00000623,Phase 3,Completed,1999-01-01,2001-12-31,Hypertension,Merck & Co,9296,Blood Pressure Reduction,Positive
+Lisinopril,NCT00000624,Phase 4,Completed,2002-01-01,2004-12-31,Heart Failure,Merck & Co,3169,Mortality Rate,Positive
